@@ -1,0 +1,111 @@
+services:
+  bash-runner:
+    build:
+      context: ../Ejercicio 1
+    container_name: bash-runner
+    networks:
+      - red_interna
+    volumes:
+      - ssh_keys:/shared:ro
+    tmpfs:
+      - /tmp
+      - /run
+      - /var/empty
+      - /home/runner/.ssh
+    cap_drop:
+      - ALL
+    cap_add:
+      - SETUID
+      - SETGID
+      - SYS_CHROOT
+      - KILL
+      - CHOWN
+    security_opt:
+      - no-new-privileges:true
+    restart: unless-stopped
+
+  c-runner:
+    build:
+      context: ../Ejercicio 2
+    container_name: c-runner
+    networks:
+      - red_interna
+    volumes:
+      - ssh_keys:/shared:ro
+    read_only: true
+    tmpfs:
+      - /tmp
+      - /run
+      - /var/empty
+      - /home/runner/.ssh
+    cap_drop:
+      - ALL
+    cap_add:
+      - SETUID
+      - SETGID
+      - SYS_CHROOT
+      - KILL
+      - CHOWN
+    security_opt:
+      - no-new-privileges:true
+    restart: unless-stopped
+
+  ada-runner:
+    build:
+      context: ../Ejercicio 3
+    container_name: ada-runner
+    networks:
+      - red_interna
+    volumes:
+      - ssh_keys:/shared:ro
+    read_only: true
+    tmpfs:
+      - /tmp
+      - /run:mode=755,uid=0,gid=0
+      - /home/runner/.ssh
+    cap_drop:
+      - ALL
+    cap_add:
+      - SETUID
+      - SETGID
+      - SYS_CHROOT
+      - KILL
+      - CHOWN
+      - AUDIT_WRITE
+    security_opt:
+      - no-new-privileges:true
+    restart: unless-stopped
+
+  manager:
+    build:
+      context: ./manager
+    container_name: manager
+    networks:
+      - red_interna
+      - red_externa
+    ports:
+      - "8080:8080"
+    volumes:
+      - ssh_keys:/shared
+      - /var/run/docker.sock:/var/run/docker.sock:ro
+    cap_drop:
+      - ALL
+    cap_add:
+      - SETUID
+      - SETGID
+      - DAC_OVERRIDE
+      - CHOWN
+      - SETPCAP
+    security_opt:
+      - no-new-privileges:false
+    restart: unless-stopped
+
+networks:
+  red_interna:
+    driver: bridge
+    internal: true
+  red_externa:
+    driver: bridge
+
+volumes:
+  ssh_keys:

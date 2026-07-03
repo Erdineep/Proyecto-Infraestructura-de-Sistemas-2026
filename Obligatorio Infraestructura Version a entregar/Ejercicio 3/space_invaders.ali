@@ -1,0 +1,194 @@
+V "GNAT Lib v14"
+M P W=b
+P SS ZX
+
+RN
+RV NO_ALLOCATORS
+RV NO_DELAY
+RV NO_DIRECT_BOOLEAN_OPERATORS
+RV NO_EXCEPTION_HANDLERS
+RV NO_EXCEPTIONS
+RV NO_FIXED_POINT
+RV NO_IO
+RV NO_IMPLICIT_CONDITIONALS
+RV NO_LOCAL_ALLOCATORS
+RV NO_RELATIVE_DELAY
+RV NO_SECONDARY_STACK
+RV NO_SELECT_STATEMENTS
+RV NO_STANDARD_ALLOCATORS_AFTER_ELABORATION
+RV NO_STANDARD_STORAGE_POOLS
+RV NO_TASK_ALLOCATORS
+RV NO_TASK_HIERARCHY
+RV NO_TASKING
+RV NO_DEFAULT_INITIALIZATION
+RV NO_DYNAMIC_SIZED_OBJECTS
+RV NO_IMPLICIT_LOOPS
+RV NO_OBSOLESCENT_FEATURES
+RV MAX_SELECT_ALTERNATIVES=2
+RV MAX_TASK_ENTRIES=1
+RV MAX_TASKS=1+
+
+U space_invaders%b	space_invaders.adb	22fb4870 NE OO SU
+W ada%s			ada.ads			ada.ali
+Z ada.calendar.delays%s	a-caldel.adb		a-caldel.ali
+W ada.integer_text_io%s	a-inteio.ads		a-inteio.ali
+Z ada.real_time%s	a-reatim.adb		a-reatim.ali
+Z ada.strings.text_buffers%s  a-sttebu.adb	a-sttebu.ali
+W ada.text_io%s		a-textio.adb		a-textio.ali
+Z system%s		system.ads		system.ali
+Z system.concat_5%s	s-conca5.adb		s-conca5.ali
+Z system.img_int%s	s-imgint.ads		s-imgint.ali
+Z system.parameters%s	s-parame.adb		s-parame.ali
+Z system.secondary_stack%s  s-secsta.adb	s-secsta.ali
+Z system.soft_links%s	s-soflin.adb		s-soflin.ali
+Z system.task_info%s	s-tasinf.adb		s-tasinf.ali
+Z system.tasking%s	s-taskin.adb		s-taskin.ali
+Z system.tasking.rendezvous%s  s-tasren.adb	s-tasren.ali
+Z system.tasking.stages%s  s-tassta.adb		s-tassta.ali
+
+D ada.ads		20250523110204 76789da1 ada%s
+D a-calend.ads		20260317171448 478f26d5 ada.calendar%s
+D a-caldel.ads		20250523110204 9f20b83d ada.calendar.delays%s
+D a-except.ads		20250523110204 e7970cd9 ada.exceptions%s
+D a-finali.ads		20250523110204 bf4f806b ada.finalization%s
+D a-inteio.ads		20250523110204 f64b89a4 ada.integer_text_io%s
+D a-ioexce.ads		20250523110204 40018c65 ada.io_exceptions%s
+D a-reatim.ads		20250523110204 d11673fd ada.real_time%s
+D a-stream.ads		20250523110204 119b8fb3 ada.streams%s
+D a-string.ads		20250523110204 90ac6797 ada.strings%s
+D a-sttebu.ads		20250523110204 f1ad67a2 ada.strings.text_buffers%s
+D a-stuten.ads		20250523110204 c6ced0ae ada.strings.utf_encoding%s
+D a-tags.ads		20250523110204 9eaa38c6 ada.tags%s
+D a-textio.ads		20250523110204 34ef47de ada.text_io%s
+D a-tiinio.ads		20250523110204 76699c8f ada.text_io.integer_io%s
+D a-unccon.ads		20250523110204 0e9b276f ada.unchecked_conversion%s
+D interfac.ads		20250523110204 9111f9c1 interfaces%s
+D i-c.ads		20250523110204 aac316ce interfaces.c%s
+D i-cstrea.ads		20250523110204 ffd01b9d interfaces.c_streams%s
+D space_invaders.adb	20260626182012 e05f860a space_invaders%b
+D system.ads		20250523110204 14286b0f system%s
+D s-atacco.ads		20250523110204 5868e3ba system.address_to_access_conversions%s
+D s-c_time.ads		20260317171448 400b4acf system.c_time%s
+D s-conca5.ads		20250523110204 4099d1db system.concat_5%s
+D s-crtl.ads		20250523110204 beb39b9e system.crtl%s
+D s-exctab.ads		20250523110204 91bef6ef system.exception_table%s
+D s-ficobl.ads		20250523110204 dc5161d4 system.file_control_block%s
+D s-finroo.ads		20250523110204 4ff27390 system.finalization_root%s
+D s-imagei.ads		20250523110204 5e131ce0 system.image_i%s
+D s-imgint.ads		20250523110204 67e4edfb system.img_int%s
+D s-linux.ads		20260317171448 96312dab system.linux%s
+D s-multip.ads		20250523110204 38ac9f73 system.multiprocessors%s
+D s-oscons.ads		20260317171448 f5ae7be5 system.os_constants%s
+D s-osinte.ads		20260317171448 a8f58951 system.os_interface%s
+D s-parame.ads		20260317171448 a1aeab5c system.parameters%s
+D s-putima.ads		20250523110204 17291fe4 system.put_images%s
+D s-secsta.ads		20250523110204 578279f5 system.secondary_stack%s
+D s-soflin.ads		20250523110204 df77073e system.soft_links%s
+D s-stache.ads		20250523110204 0b81c1fe system.stack_checking%s
+D s-stausa.ads		20250523110204 5be75682 system.stack_usage%s
+D s-stalib.ads		20250523110204 1c9580f6 system.standard_library%s
+D s-stoele.ads		20250523110204 ccded4e8 system.storage_elements%s
+D s-tasinf.ads		20250523110204 528dde74 system.task_info%s
+D s-taspri.ads		20250523110204 4ec891e7 system.task_primitives%s
+D s-taprop.ads		20250523110204 6eefbe12 system.task_primitives.operations%s
+D s-taskin.ads		20250523110204 ebc4edbe system.tasking%s
+D s-taprob.ads		20250523110204 acd6094d system.tasking.protected_objects%s
+D s-tpoben.ads		20250523110204 60ad3dae system.tasking.protected_objects.entries%s
+D s-tasren.ads		20250523110204 a67a9949 system.tasking.rendezvous%s
+D s-tassta.ads		20250523110204 cca55c94 system.tasking.stages%s
+D s-traent.ads		20250523110204 c81cbf8c system.traceback_entries%s
+D s-unstyp.ads		20250523110204 fa2a7f59 system.unsigned_types%s
+D s-valspe.ads		20250523110204 b0fcd073 system.val_spec%s
+D s-vaispe.ads		20250523110204 8280550e system.value_i_spec%s
+D s-vauspe.ads		20250523110204 89269ba5 system.value_u_spec%s
+D s-vs_int.ads		20250523110204 06b6b724 system.vs_int%s
+D s-vs_uns.ads		20250523110204 e7f47a27 system.vs_uns%s
+D s-wchcon.ads		20250523110204 d9032363 system.wch_con%s
+G a e
+G c Z b b [space_invaders standard 4 11 none]
+X 1 ada.ads
+16K9*Ada 20e8 20|1r6 1r30 2r6 2r31
+X 6 a-inteio.ads
+18K13*Integer_Text_IO[15|46] 20|2w10 2r35
+X 14 a-textio.ads
+58K13*Text_IO 785e16 20|1w10 1r34
+464U14*Get_Immediate 20|58s10
+515U14*Put 20|43s7 200s7 201s7 207s13 215s13 221s7 225s7 312s4 313s4
+565U14*Put_Line 20|315s7 317s7
+X 20 space_invaders.adb
+4U11*Space_Invaders 4b11 320l5 320t19
+6i4 ANCHO{integer} 84r24 97r27 283r29
+7i4 ALTO{integer} 162r40 220r16 228r16
+8i4 NUM_NAVES{integer} 21r31 85r24 104r24 143r30 173r24 204r21 233r21
+9i4 MAX_BALAS{integer} 30r31 212r21 244r21
+11i4 Canon_X{integer} 220r22 279r19 280m19 280r30 283r19 284m19 284r30 292r46
+12b4 Juego_Activo{boolean} 13r21 57r24 79r24 131r24 266r10 296m16 302m10
+. 305r10 311m4
+16R9 Nave_Info 20e14 21r45
+17i7 X{integer} 87r36 88r50 90r36 91r50 106m33 106r55 125m28 175r38 206r59
+18i7 Y{integer} 126m28 176r38 206r39
+19b7 Viva{boolean} 86r33 105r33 127m28 132r45 135m37 174r33 205r30 234r30
+21a4 Naves_Estado(16R9) 86r16 87r19 88r33 90r19 91r33 105r16 106m16 106r38
+. 125m10 126m10 127m10 132r24 135m16 174r16 175r21 176r21 205r13 206r22 206r42
+. 234r13
+22i4 Direccion{integer} 98m13 100m13 106r59
+25R9 Bala_Info 29e14 30r45
+26i7 X{integer} 31m19 161m30 214r59
+27i7 Y{integer} 31m27 162m30 168m33 168r61 170r43 176r65 214r39
+28b7 Activa{boolean} 31m35 163m30 183m39 188r47 191m30 213r30 245r34
+30a4 Balas_Estado(25R9) 161m10 162m10 163m10 168m10 168r38 170r20 176r42
+. 183m16 188r24 191m7 213r13 214r22 214r42 245r17
+34V13 Int_To_Str{string} 34b13 34>25 38l8 38t18 43s30 43s55
+34i25 N{integer} 35r45
+35a7 S{string} 37r14 37r17 37r32
+41U14 Goto_XY 41b14 41>23 41>28 44l8 44t15 206s13 214s13 220s7 224s7 228s7
+41i23 Row{integer} 43r42
+41i28 Col{integer} 43r67
+49t9 Teclado 53b14 67l8 67t15 269r10
+50Y13 Leer 50<19 60b20 62l17 62t21 269s18
+50e19 C{character} 61m16 61r16
+54e7 Ch{character} 58m25 61r21
+60e26 C{character}
+72t9 Movimiento_Naves 74b14 110l8 110t24
+75i7 Limite_Der{integer} 83m10 87r44 88m19 97r13
+76i7 Limite_Izq{integer} 84m10 90r40 91m19 99r16
+85i14 I{integer} 86r30 87r33 88r47 90r33 91r47
+104i14 I{integer} 105r30 106r30 106r52
+115T14 Nave 118l8 118e12 120b14 141l8 141t12 143r44
+116Y13 Inicializar 116>26 116>43 116>59 123b14 128l11 128t22 259s23 262s27
+116i26 ID{integer} 124r36 125r24 126r24 127r24
+116i43 X{integer} 125r36
+116i59 Y{integer} 126r36
+117Y13 Colision 134b20 136l17 136t25 179s35
+121i7 Mi_ID{integer} 124m10 132r38 135r30
+123i27 ID{integer}
+123i44 X{integer}
+123i60 Y{integer}
+143a4 Naves_Tasks(115T14) 179r19 259r7 262r7
+148T14 Bala 150l8 150e12 152r28 154b14 192l8 192t12 290r51
+149Y13 Inicializar 149>26 149>42 158b14 164l11 164t22 292s33
+149i26 X{integer} 159r21 161r40
+149i42 Slot{integer} 160r21 161r24 162r24 163r24
+152P9 Bala_Ptr(148T14) 290r35
+155i7 Bala_X{integer} 159m10 175r42
+156i7 Mi_Slot{integer} 160m10 168r24 168r52 170r34 176r56 183r30 188r38 191r21
+158i27 X{integer}
+158i43 Slot{integer}
+173i14 I{integer} 174r30 175r35 176r35 179r32
+197U14 Redibujar 197b14 229l8 229t17 306s10
+204i11 I{integer} 205r27 206r36 206r56
+212i11 I{integer} 213r27 214r36 214r56
+231V13 Quedan_Naves{boolean} 231b13 239l8 239t20 266s27 301s14 314s7
+233i11 I{integer} 234r27
+242V13 Slot_Libre{integer} 242b13 250l8 250t18 287s24
+244i11 I{integer} 245r31 246r20
+252e4 Input_Char{character} 269m24 277r15
+253b4 Hay_Input{boolean} 270m10 273m10 276r10
+254i4 Slot{integer} 287m16 288r19 292r55
+258i8 I{integer} 259r20 259r36 259r43
+261i8 I{integer} 262r20 262r40 262r51
+290p22 Nueva_Bala{152P9} 292r22
+X 40 s-stausa.ads
+207U14*Initialize 208i<c,__gnat_stack_usage_initialize>22
+272U14*Output_Results 276i<c,__gnat_stack_usage_output_results>22
+
